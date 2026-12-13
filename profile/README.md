@@ -43,7 +43,8 @@ go get github.com/opensms-io/opensms-go
 ## AI assistants
 
 Claude, ChatGPT, Cursor, VS Code and other MCP clients can connect to `https://opensms.io/mcp`. You
-approve each connection and choose the workspace, environment and permissions it gets. See
+sign in with OAuth and choose the workspace, environment and permissions for each connection.
+Start in sandbox. Live access requires an owner or admin and a workspace approved for live sending. See
 [AI assistants (MCP)](https://opensms.io/docs/integrate/mcp/).
 
 ## Documentation
